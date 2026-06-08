@@ -1,0 +1,282 @@
+{
+  "main": {
+    "id": "d682d58e1fbd6bbc",
+    "type": "split",
+    "children": [
+      {
+        "id": "a41d1bd1c98cd216",
+        "type": "tabs",
+        "dimension": 82.66897746967071,
+        "children": [
+          {
+            "id": "f8fdb49a84d565e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Megalist of Grok-Found Models.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Megalist of Grok-Found Models"
+            }
+          },
+          {
+            "id": "fdfafdee5ce9a46c",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Images/Raguda Deathclaw Showcase NSFW.png"
+              },
+              "icon": "lucide-image",
+              "title": "Raguda Deathclaw Showcase NSFW"
+            }
+          },
+          {
+            "id": "14ee843a849331e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Main Files/Model Lists/Fallout/Fallout.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fallout"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "84cc313863db46b8",
+        "type": "tabs",
+        "dimension": 17.33102253032929,
+        "children": [
+          {
+            "id": "ca23174b5f6a3e07",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5c50d073b9f1524c",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d0265ffa9536ccf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e4e438c9242b8a18",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b069f0f8f097ca38",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f0974d6b35a4fc4b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 521.5
+  },
+  "right": {
+    "id": "9b18609b3adb633c",
+    "type": "split",
+    "children": [
+      {
+        "id": "9263a25951d6b0fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c25ca5094aaf23f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Main Files/Model Lists/Undertale & Deltarune/TwilightV0ids - Toriel (UT&DR)/TwilightV0ids - Toriel (UT&DR).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TwilightV0ids - Toriel (UT&DR)"
+            }
+          },
+          {
+            "id": "687205453647c1c9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Main Files/Model Lists/Undertale & Deltarune/TwilightV0ids - Toriel (UT&DR)/TwilightV0ids - Toriel (UT&DR).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from TwilightV0ids - Toriel (UT&DR)"
+            }
+          },
+          {
+            "id": "b4d6ac473bb7a040",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8192662fba5aeada",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "37f5fe81f73f066c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Main Files/Model Lists/Undertale & Deltarune/TwilightV0ids - Toriel (UT&DR)/TwilightV0ids - Toriel (UT&DR).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of TwilightV0ids - Toriel (UT&DR)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "publish:Publish changes...": false
+    }
+  },
+  "active": "e4e438c9242b8a18",
+  "lastOpenFiles": [
+    "Main Files/Artist Pages/Raguda/Raguda.md",
+    "Main Files/Artist Pages/Raguda/Images/Raguda Twitter Screenshot 8.06.2026.png",
+    "Main Files/Artist Pages/Raguda/Images",
+    "Main Files/Model Lists/OCs/Raguda - Lizard/Images/Raguda Lizard Icon.png",
+    "Main Files/Model Lists/OCs/Raguda - Lizard/Raguda - Lizard.md",
+    "Main Files/Model Lists/OCs/Raguda - Lizard/Images/Raguda Lizard Showcase NSFW.png",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Raguda - Snek (1).md",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Showcase NSFW 2.png",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Showcase NSFW.png",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Showcase.png",
+    "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Images/Raguda Deathclaw Showcase NSFW.png",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Icon.png",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images",
+    "Main Files/Model Lists/OCs/Raguda - Snek (2)/Images/Raguda Snek (2) Showcase NSFW.png",
+    "Main Files/Model Lists/OCs/Raguda - Snek (2)/Images/Raguda Snek (2) Showcase.png",
+    "Main Files/Model Lists/OCs/Raguda - Lizard/Images",
+    "Main Files/Model Lists/OCs/Raguda - Lizard",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)",
+    "Main Files/Model Lists/OCs/New folder",
+    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Raguda - Toriel/Raguda - Toriel.md",
+    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC/Raguda - Ghostlike.md",
+    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC/Images",
+    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC/New folder",
+    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC",
+    "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Raguda - Deathclaw.md",
+    "Main Files/Model Lists/Fallout/Deathclaws/Deathclaw.md",
+    "Main Files/Model Lists/Fallout/Fallout.md",
+    "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Images",
+    "Main Files/Model Lists/Pokemon/Delphox/Delphox.md",
+    "Main Files/Model Lists/Pokemon/Pokemon.md",
+    "Main Files/Model Lists/Pokemon/Charizard/Charizard.md",
+    "Templates/Character List Template.md",
+    "Main Files/Model Lists/Pokemon/Delphox/Raguda - Delphox/Images/Raguda - Delphox.md",
+    "Main Files/Model Lists/Undertale & Deltarune/@ListPages/Toriel.md",
+    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Warfaremachine - Toriel/Warfaremachine - Toriel.md",
+    "Main Files/Model Lists/Digimon/Taomon/Raguda - Taomon/Raguda - Taomon.md",
+    "Main Files/Model Lists/Digimon/Taomon/Taomon.md",
+    "Main Files/Model Lists/Digimon/Digimon.md",
+    "Main Files/Model Lists/Undertale & Deltarune/Toriel/TwilightV0ids - Toriel (UT&DR)/TwilightV0ids - Toriel (UT&DR).md",
+    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Lui - Toriel/Lui - Toriel.md",
+    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Bom39 - Toriel (Toriel Mama) (UT)/Bom39 - Toriel (Toriel Mama) (UT).md",
+    "Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/Arkoren - Charizard (Zard).md",
+    "Main Files/Artist Pages/Octal_NSFW/Octal_NSFW.md",
+    "Main Page.md",
+    "Main Files/Model Lists/Helluva Boss & Hazbin Hotel/Helluva Boss & Hazbin Hotel.md"
+  ]
+}

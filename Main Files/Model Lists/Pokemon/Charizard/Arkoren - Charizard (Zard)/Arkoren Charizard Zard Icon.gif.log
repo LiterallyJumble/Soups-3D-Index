@@ -1,0 +1,22 @@
+C:/Program Files/Krita (x64)/bin/ffmpeg.exe -hide_banner -y -y -r 30 -start_number 0 -start_number_range 1 -i N:/Obsidian Vaults/Model and Creator Index/Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/frame%04d.png -i N:/Obsidian Vaults/Model and Creator Index/Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/KritaTempPalettegen_%06d.png -lavfi [0:v][1:v]paletteuse=dither=sierra2_4a:diff_mode=none -f gif -loop 0 -gifflags +transdiff N:/Obsidian Vaults/Model and Creator Index/Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/Arkoren Charizard Zard Icon.gif
+=====================================================
+Input #0, image2, from 'N:/Obsidian Vaults/Model and Creator Index/Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/frame%04d.png':
+  Duration: 00:00:11.60, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: png, rgba(pc), 512x512 [SAR 9448:9448 DAR 1:1], 25 fps, 25 tbr, 25 tbn, 25 tbc
+Input #1, image2, from 'N:/Obsidian Vaults/Model and Creator Index/Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/KritaTempPalettegen_%06d.png':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: N/A
+  Stream #1:0: Video: png, rgba(pc), 16x16 [SAR 1:1 DAR 1:1], 25 fps, 25 tbr, 25 tbn, 25 tbc
+Stream mapping:
+  Stream #0:0 (png) -> paletteuse:default
+  Stream #1:0 (png) -> paletteuse:palette
+  paletteuse -> Stream #0:0 (gif)
+Press [q] to stop, [?] for help
+[image2 @ 0000020e6f44ab00] Thread message queue blocking; consider raising the thread_queue_size option (current value: 8)
+Output #0, gif, to 'N:/Obsidian Vaults/Model and Creator Index/Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/Arkoren Charizard Zard Icon.gif':
+  Metadata:
+    encoder         : Lavf58.76.100
+  Stream #0:0: Video: gif, pal8(pc, gbr/unknown/unknown, progressive), 512x512 [SAR 1:1 DAR 1:1], q=2-31, 200 kb/s, 30 fps, 100 tbn (default)
+    Metadata:
+      encoder         : Lavc58.134.100 gif
+frame=    1 fps=0.0 q=-0.0 size=       0kB time=00:00:00.01 bitrate=   0.0kbits/s speed=0.537x    frame=   20 fps=0.0 q=-0.0 size=    1280kB time=00:00:00.64 bitrate=16384.0kbits/s speed=1.23x    frame=   43 fps= 42 q=-0.0 size=    3072kB time=00:00:01.41 bitrate=17848.1kbits/s speed=1.37x    frame=   64 fps= 42 q=-0.0 size=    4608kB time=00:00:02.11 bitrate=17890.4kbits/s speed=1.38x    frame=   84 fps= 41 q=-0.0 size=    6144kB time=00:00:02.78 bitrate=18104.9kbits/s speed=1.36x    frame=  102 fps= 40 q=-0.0 size=    7680kB time=00:00:03.38 bitrate=18613.8kbits/s speed=1.32x    frame=  115 fps= 37 q=-0.0 size=    8704kB time=00:00:03.81 bitrate=18714.7kbits/s speed=1.23x    frame=  133 fps= 37 q=-0.0 size=    9984kB time=00:00:04.41 bitrate=18546.2kbits/s speed=1.22x    frame=  157 fps= 38 q=-0.0 size=   12032kB time=00:00:05.21 bitrate=18918.6kbits/s speed=1.27x    frame=  179 fps= 39 q=-0.0 size=   13568kB time=00:00:05.94 bitrate=18712.0kbits/s speed=1.29x    frame=  204 fps= 40 q=-0.0 size=   15360kB time=00:00:06.78 bitrate=18558.9kbits/s speed=1.32x    frame=  229 fps= 41 q=-0.0 size=   17408kB time=00:00:07.61 bitrate=18739.3kbits/s speed=1.35x    frame=  251 fps= 41 q=-0.0 size=   18944kB time=00:00:08.34 bitrate=18607.8kbits/s speed=1.35x    frame=  277 fps= 41 q=-0.0 size=   20992kB time=00:00:09.21 bitrate=18671.7kbits/s speed=1.38x    frame=  290 fps= 42 q=-0.0 Lsize=   22169kB time=00:00:09.64 bitrate=18838.9kbits/s speed=1.38x    
+video:22169kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.000088%
