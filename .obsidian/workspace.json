@@ -6,7 +6,7 @@
       {
         "id": "a41d1bd1c98cd216",
         "type": "tabs",
-        "dimension": 82.66897746967071,
+        "dimension": 78.70967741935485,
         "children": [
           {
             "id": "f8fdb49a84d565e2",
@@ -28,10 +28,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Images/Raguda Deathclaw Showcase NSFW.png"
+                "file": "Main Files/Artist Pages/LeoDaModeler/Images/LeoDaModeler Commission Screenshot.png"
               },
               "icon": "lucide-image",
-              "title": "Raguda Deathclaw Showcase NSFW"
+              "title": "LeoDaModeler Commission Screenshot"
             }
           },
           {
@@ -54,7 +54,7 @@
       {
         "id": "84cc313863db46b8",
         "type": "tabs",
-        "dimension": 17.33102253032929,
+        "dimension": 21.29032258064516,
         "children": [
           {
             "id": "ca23174b5f6a3e07",
@@ -125,7 +125,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 521.5
+    "width": 558.5
   },
   "right": {
     "id": "9b18609b3adb633c",
@@ -233,50 +233,51 @@
   },
   "active": "e4e438c9242b8a18",
   "lastOpenFiles": [
-    "Main Files/Artist Pages/Raguda/Raguda.md",
-    "Main Files/Artist Pages/Raguda/Images/Raguda Twitter Screenshot 8.06.2026.png",
-    "Main Files/Artist Pages/Raguda/Images",
-    "Main Files/Model Lists/OCs/Raguda - Lizard/Images/Raguda Lizard Icon.png",
-    "Main Files/Model Lists/OCs/Raguda - Lizard/Raguda - Lizard.md",
-    "Main Files/Model Lists/OCs/Raguda - Lizard/Images/Raguda Lizard Showcase NSFW.png",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Raguda - Snek (1).md",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Showcase NSFW 2.png",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Showcase NSFW.png",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Showcase.png",
-    "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Images/Raguda Deathclaw Showcase NSFW.png",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images/Raguda Snek (1) Icon.png",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Images",
-    "Main Files/Model Lists/OCs/Raguda - Snek (2)/Images/Raguda Snek (2) Showcase NSFW.png",
-    "Main Files/Model Lists/OCs/Raguda - Snek (2)/Images/Raguda Snek (2) Showcase.png",
-    "Main Files/Model Lists/OCs/Raguda - Lizard/Images",
-    "Main Files/Model Lists/OCs/Raguda - Lizard",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)",
-    "Main Files/Model Lists/OCs/New folder",
-    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Raguda - Toriel/Raguda - Toriel.md",
-    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC/Raguda - Ghostlike.md",
-    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC/Images",
-    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC/New folder",
-    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC",
-    "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Raguda - Deathclaw.md",
-    "Main Files/Model Lists/Fallout/Deathclaws/Deathclaw.md",
-    "Main Files/Model Lists/Fallout/Fallout.md",
-    "Main Files/Model Lists/Fallout/Deathclaws/Raguda - Deathclaw/Images",
-    "Main Files/Model Lists/Pokemon/Delphox/Delphox.md",
-    "Main Files/Model Lists/Pokemon/Pokemon.md",
-    "Main Files/Model Lists/Pokemon/Charizard/Charizard.md",
-    "Templates/Character List Template.md",
-    "Main Files/Model Lists/Pokemon/Delphox/Raguda - Delphox/Images/Raguda - Delphox.md",
+    "Main Files/Artist Pages/LeoDaModeler/Images/LeoDaModeler Twitter Screenshot 9.06.2026.png",
+    "Main Files/Model Lists/Helluva Boss & Hazbin Hotel/Loona (Helluva Boss)/LeoDaModeler - Loona/LeoDaModeler - Loona (SCULPT).md",
+    "Main Files/Artist Pages/LeoDaModeler/LeoDaModeler.md",
+    "Main Files/Artist Pages/LeoDaModeler/Images/LeoDaModeler Commission Screenshot.png",
+    "Main Files/Model Lists/Helluva Boss & Hazbin Hotel/Loona (Helluva Boss)/Loona (Helluva Boss).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/Images/LeoDaModeler Athena Lance (LeoDaModeler) Showcase NSFW.mov",
+    "Main Files/Model Lists/OCs/OCs.md",
+    "Main Files/Artist Pages/LeoDaModeler/Images",
+    "Main Files/Artist Pages/LeoDaModeler",
+    "Main Files/Model Lists/Sonic/Sonic.md",
+    "Main Files/Model Lists/Bases/Furry Female",
+    "Main Files/Model Lists/Bases/Furry Male",
+    "Main Files/Model Lists/Bases/Female",
+    "Main Files/Model Lists/Bases/Male",
+    "Main Files/Model Lists/Bases",
+    "Main Files/Model Lists/Sonic/Rouge/Rouge.md",
+    "Main Files/Model Lists/Sonic/Rouge/LeoDaModeler - Rouge/LeoDaModeler - Rouge (SCULPT).md",
     "Main Files/Model Lists/Undertale & Deltarune/@ListPages/Toriel.md",
-    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Warfaremachine - Toriel/Warfaremachine - Toriel.md",
-    "Main Files/Model Lists/Digimon/Taomon/Raguda - Taomon/Raguda - Taomon.md",
-    "Main Files/Model Lists/Digimon/Taomon/Taomon.md",
-    "Main Files/Model Lists/Digimon/Digimon.md",
-    "Main Files/Model Lists/Undertale & Deltarune/Toriel/TwilightV0ids - Toriel (UT&DR)/TwilightV0ids - Toriel (UT&DR).md",
-    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Lui - Toriel/Lui - Toriel.md",
-    "Main Files/Model Lists/Undertale & Deltarune/Toriel/Bom39 - Toriel (Toriel Mama) (UT)/Bom39 - Toriel (Toriel Mama) (UT).md",
-    "Main Files/Model Lists/Pokemon/Charizard/Arkoren - Charizard (Zard)/Arkoren - Charizard (Zard).md",
-    "Main Files/Artist Pages/Octal_NSFW/Octal_NSFW.md",
-    "Main Page.md",
-    "Main Files/Model Lists/Helluva Boss & Hazbin Hotel/Helluva Boss & Hazbin Hotel.md"
+    "Main Files/Model Lists/Sonic/Rouge",
+    "Main Files/Model Lists/Sonic",
+    "Main Files/Model Lists/Son.canvas",
+    "Main Files/Model Lists/Kung-Fu Panda/Master Tigress/Master Tigress.md",
+    "Main Files/Model Lists/Kung-Fu Panda/Master Tigress/LeoDaModeler - Tigress/LeoDaModeler - Tigress (SCULPT).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/LeoDaModeler - Athena Lance (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Helena (LeoDaModeler)/LeoDaModeler - Helena (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Fem Shork (LeoDaModeler)/LeoDaModeler - Fem Shork  (LeoDaModeler).md",
+    "Main Files/Model Lists/Kung-Fu Panda/Tai Lung/LeoDaModeler - Tai Lung/LeoDaModeler - Tai Lung.md",
+    "Main Files/Model Lists/Kung-Fu Panda/Tai Lung/LeoDaModeler - Tai Lung/Images/LeoDaModeler Tai Lung Icon.png",
+    "Main Files/Model Lists/Bases/Female/LeoDaModeler - Female Base/LeoDaModeler - Female Base (Blockout).md",
+    "Main Files/Model Lists/Bases/Female/LeoDaModeler - Female Base/Images/LeoDaModeler Female Base Icon.png",
+    "Main Files/Model Lists/OCs/Raguda - Lizard/Raguda - Lizard (Raguda).md",
+    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Raguda - Snek (1) (Raguda).md",
+    "Main Files/Model Lists/OCs/Raguda - Snek (2)/Raguda - Snek (2) (Raguda).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Fem Shork (LeoDaModeler)/Images/LeoDaModeler Fem Shork (LeoDaModeler) Showcase NSFW.png",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/LeoDaModeler - Dallas (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/Images/LeoDaModeler Athena Lance (LeoDaModeler) Images.png",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/Images/LeoDaModeler Athena Lance (LeoDaModeler) Showcase.png",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/Images/LeoDaModeler Dallas (LeoDaModeler) Images.png",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/Images/LeoDaModeler Dallas (LeoDaModeler) Showcase.png",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/Images/LeoDaModeler Dallas (LeoDaModeler) Showcase NSFW.png",
+    "Megalist of Grok-Found Models.md",
+    "Main Files/Model Lists/Bases/Male/LeoDaModeler - Hunk/LeoDaModeler - Hunk (SCULPT).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Isabella (LeoDaModeler)/LeoDaModeler - Isabella (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Islana (LeoDaModeler)/LeoDaModeler - Islana (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Marcia (LeoDaModeler)/LeoDaModeler - Marcia (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Stella (LeoDaModeler)/LeoDaModeler - Stella (LeoDaModeler).md"
   ]
 }

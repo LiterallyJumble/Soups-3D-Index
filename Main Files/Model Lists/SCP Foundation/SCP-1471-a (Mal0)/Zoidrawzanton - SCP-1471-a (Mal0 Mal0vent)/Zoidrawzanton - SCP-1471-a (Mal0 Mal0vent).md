@@ -10,7 +10,7 @@
 |    **Artist**     | [[Zoidrawzanton]]                                                  |
 |     **Price**     | Free                                                               |
 |   **Download**    | - [Patreon](https://www.patreon.com/posts/malo-3d-model-129437282) |
-|     **Tags**      | - #SCP<br>- #Pussy<br>- #NeedsShowcase                             |
+|     **Tags**      | - #SCP<br>- #Blender<br>- #VRChat<br>- #Pussy<br>- #NeedsShowcase  |
 | **Date Released** | 21/05/2025                                                         |
 |  **Date Added**   | 7/06/2026                                                          |
 

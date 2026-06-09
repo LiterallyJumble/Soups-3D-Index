@@ -28,6 +28,6 @@
 # OBJ / FBX / MMD / Etc..
 
 
-| [[Main Page]] - [[Helluva Boss & Hazbin Hotel]] |
-| :---------------------------------------------: |
-|                                                 |
+|               [[Main Page]] - [[Helluva Boss & Hazbin Hotel]]                |
+| :--------------------------------------------------------------------------: |
+| ![[LeoDaModeler Loona Icon.png]]<br>[[LeoDaModeler - Loona (SCULPT)]] (.blend SCULPT) |

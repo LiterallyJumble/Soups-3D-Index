@@ -1,12 +1,33 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "OCs",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
+    {
+      "query": "tag:#Sculpt",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
+    },
+    {
+      "query": "tag:#SFM",
+      "color": {
+        "a": 1,
+        "rgb": 16766008
+      }
+    },
+    {
+      "query": "tag:#VRChat  ",
+      "color": {
+        "a": 1,
+        "rgb": 4745214
+      }
+    },
     {
       "query": "tag: #Blender  ",
       "color": {
@@ -15,17 +36,10 @@
       }
     },
     {
-      "query": "tag:#SFM",
+      "query": "path:\"Main Files/Artist Pages\"  ",
       "color": {
         "a": 1,
-        "rgb": 11657298
-      }
-    },
-    {
-      "query": "tag:#VRChat  ",
-      "color": {
-        "a": 1,
-        "rgb": 4768254
+        "rgb": 14701138
       }
     }
   ],
@@ -39,6 +53,6 @@
   "repelStrength": 10,
   "linkStrength": 0.395833333333333,
   "linkDistance": 250,
-  "scale": 0.38230109687699504,
-  "close": true
+  "scale": 0.5359795996225878,
+  "close": false
 }
