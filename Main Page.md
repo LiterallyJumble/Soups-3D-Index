@@ -14,8 +14,10 @@
 | [[Pokemon]]                     | 6              |
 | [[Helluva Boss & Hazbin Hotel]] | 3              |
 | [[Fallout]]                     | 2              |
-| [[Voices of the Void]]          | 2              |
+| [[Voices of the Void]]          | 3              |
 | [[SCP Foundation]]              | 16             |
+| [[Kung-Fu Panda]]               | 3              |
+| [[OCs]]                         | 13             |
 
 
 >Please contact me on [Twitter](https://x.com/RandicineArtist) or Discord (@LiterallyJumble) with any questions or concerns. If you have a model you would like added, please DM me so I can add it! Very soon there'll be a github of the site containing the templates and MD files of each page, allowing you to simply send me a zip containing a premade website :>

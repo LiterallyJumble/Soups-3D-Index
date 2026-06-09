@@ -9,7 +9,7 @@
 |    **Artist**    | [[Octal_NSFW]]                                                                                                                                                                           |
 |    **Price**     | US$7.50                                                                                                                                                                                  |
 |     **Buy**      | - [itch.io](https://octalnsfw.itch.io/blender-18-chica) (Blender)<br>- [itch.io](https://octalnsfw.itch.io/sfm-18-chica) (SFM)<br>- [Payhip](https://payhip.com/b/n5HDM) (Blender & SFM) |
-|     **Tags**     | - #FNaF<br>- #Female <br>- #Futa (Toggle)<br>- #NeedsShowcase                                                                                                                            |
+|     **Tags**     | - #FNaF<br>- #Blender<br>- #Female <br>- #Futa (Toggle)<br>- #NeedsShowcase                                                                                                              |
 | **Date Created** | 2/07/2025                                                                                                                                                                                |
 |  **Date Added**  | 13/05/2026                                                                                                                                                                               |
 

@@ -3,15 +3,15 @@
 >[!warning]- NSFW
 >![[Raguda Snek (2) Showcase NSFW.png]]
 
-|     **Media**     | [[OCs]]                                                                                   |
-| :---------------: | ----------------------------------------------------------------------------------------- |
-|   **Character**   | [[Raguda Snek (1)]]                                                                       |
-|    **Artist**     | [[Raguda]]                                                                                |
-|     **Price**     | US$10.00 (Subscription)                                                                   |
-|   **Download**    | - Patreon                                                                                 |
-|     **Tags**      | - #Blender<br>- #Snake<br>- #OC<br>- #NSFW<br>- #Female<br>- #Scalie<br>- #NeedsShowcase  |
-| **Date Released** | 4/02/2026                                                                                 |
-|  **Date Added**   | 7/06/2026                                                                                 |
+|     **Media**     | [[OCs]]                                                                                  |
+| :---------------: | ---------------------------------------------------------------------------------------- |
+|   **Character**   | Raguda Snek (2)                                                                          |
+|    **Artist**     | [[Raguda]]                                                                               |
+|     **Price**     | US$10.00 (Subscription)                                                                  |
+|   **Download**    | - Patreon                                                                                |
+|     **Tags**      | - #Blender<br>- #Snake<br>- #OC<br>- #NSFW<br>- #Female<br>- #Scalie<br>- #NeedsShowcase |
+| **Date Released** | 4/02/2026                                                                                |
+|  **Date Added**   | 7/06/2026                                                                                |
 
 ***
 # Popular Uses

@@ -6,7 +6,7 @@
       {
         "id": "a41d1bd1c98cd216",
         "type": "tabs",
-        "dimension": 78.70967741935485,
+        "dimension": 67.21311475409836,
         "children": [
           {
             "id": "f8fdb49a84d565e2",
@@ -26,12 +26,24 @@
             "id": "fdfafdee5ce9a46c",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Main Files/Artist Pages/LeoDaModeler/Images/LeoDaModeler Commission Screenshot.png"
+                "file": "Main Page.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": true,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-image",
-              "title": "LeoDaModeler Commission Screenshot"
+              "icon": "lucide-file",
+              "title": "Main Page"
             }
           },
           {
@@ -54,7 +66,7 @@
       {
         "id": "84cc313863db46b8",
         "type": "tabs",
-        "dimension": 21.29032258064516,
+        "dimension": 32.78688524590164,
         "children": [
           {
             "id": "ca23174b5f6a3e07",
@@ -125,7 +137,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 558.5
+    "width": 333.5
   },
   "right": {
     "id": "9b18609b3adb633c",
@@ -231,15 +243,32 @@
       "publish:Publish changes...": false
     }
   },
-  "active": "e4e438c9242b8a18",
+  "active": "fdfafdee5ce9a46c",
   "lastOpenFiles": [
+    "Main Files/Artist Pages/LeoDaModeler/LeoDaModeler.md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Helena (LeoDaModeler)/LeoDaModeler - Helena (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/OCs.md",
+    "Main Files/Model Lists/Pokemon/Delphox/Delphox.md",
+    "Main Files/Model Lists/Five Nights at Freddy's/Five Nights at Freddy's/FNaF1 - Vintage Chica - Octal_NSFW (Paid)/FNaF1 - Vintage Chica - Octal_NSFW (Paid).md",
+    "Main Files/Model Lists/Five Nights at Freddy's/Five Nights at Freddy's/FNaF1 - Chica - Octal_NSFW (Paid)/FNaF1 - Chica - Octal_NSFW (Paid).md",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Fem Shork (LeoDaModeler)/LeoDaModeler - Fem Shork  (LeoDaModeler).md",
+    "Main Files/Model Lists/OCs/Raguda - Snek (2)/Raguda - Snek (2) (Raguda).md",
+    "Main Page.md",
+    "Raguda Snek (1).md",
+    "Main Files/Model Lists/OCs/Raguda - Ghostlike OC/Raguda - Ghostlike.md",
+    "Main Files/Model Lists/Kung-Fu Panda/Kung-Fu Panda.md",
+    "Main Files/Model Lists/Kung-Fu Panda/Master Tigress/Master Tigress.md",
+    "Main Files/Model Lists/Kung-Fu Panda/Tai Lung/Tai Lung.md",
+    "Main Files/Model Lists/Voices of the Void/Ariral/Arirals.md",
+    "Main Files/Model Lists/Voices of the Void/Voices of the Void.md",
+    "Megalist of Grok-Found Models.md",
+    "Main Files/Model Lists/Kung-Fu Panda/Tai Lung/LeoDaModeler - Tai Lung/LeoDaModeler - Tai Lung.md",
+    "Main Files/Artist Pages/LeoDaModeler/Images/LeoDaModeler Commission Screenshot.png",
+    "Main Files/Model Lists/OCs/LeoDaModeler - Stella (LeoDaModeler)/Images/Thumbs.db",
     "Main Files/Artist Pages/LeoDaModeler/Images/LeoDaModeler Twitter Screenshot 9.06.2026.png",
     "Main Files/Model Lists/Helluva Boss & Hazbin Hotel/Loona (Helluva Boss)/LeoDaModeler - Loona/LeoDaModeler - Loona (SCULPT).md",
-    "Main Files/Artist Pages/LeoDaModeler/LeoDaModeler.md",
-    "Main Files/Artist Pages/LeoDaModeler/Images/LeoDaModeler Commission Screenshot.png",
     "Main Files/Model Lists/Helluva Boss & Hazbin Hotel/Loona (Helluva Boss)/Loona (Helluva Boss).md",
     "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/Images/LeoDaModeler Athena Lance (LeoDaModeler) Showcase NSFW.mov",
-    "Main Files/Model Lists/OCs/OCs.md",
     "Main Files/Artist Pages/LeoDaModeler/Images",
     "Main Files/Artist Pages/LeoDaModeler",
     "Main Files/Model Lists/Sonic/Sonic.md",
@@ -252,32 +281,16 @@
     "Main Files/Model Lists/Sonic/Rouge/LeoDaModeler - Rouge/LeoDaModeler - Rouge (SCULPT).md",
     "Main Files/Model Lists/Undertale & Deltarune/@ListPages/Toriel.md",
     "Main Files/Model Lists/Sonic/Rouge",
-    "Main Files/Model Lists/Sonic",
     "Main Files/Model Lists/Son.canvas",
-    "Main Files/Model Lists/Kung-Fu Panda/Master Tigress/Master Tigress.md",
     "Main Files/Model Lists/Kung-Fu Panda/Master Tigress/LeoDaModeler - Tigress/LeoDaModeler - Tigress (SCULPT).md",
     "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/LeoDaModeler - Athena Lance (LeoDaModeler).md",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Helena (LeoDaModeler)/LeoDaModeler - Helena (LeoDaModeler).md",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Fem Shork (LeoDaModeler)/LeoDaModeler - Fem Shork  (LeoDaModeler).md",
-    "Main Files/Model Lists/Kung-Fu Panda/Tai Lung/LeoDaModeler - Tai Lung/LeoDaModeler - Tai Lung.md",
     "Main Files/Model Lists/Kung-Fu Panda/Tai Lung/LeoDaModeler - Tai Lung/Images/LeoDaModeler Tai Lung Icon.png",
-    "Main Files/Model Lists/Bases/Female/LeoDaModeler - Female Base/LeoDaModeler - Female Base (Blockout).md",
     "Main Files/Model Lists/Bases/Female/LeoDaModeler - Female Base/Images/LeoDaModeler Female Base Icon.png",
-    "Main Files/Model Lists/OCs/Raguda - Lizard/Raguda - Lizard (Raguda).md",
-    "Main Files/Model Lists/OCs/Raguda - Snek (1)/Raguda - Snek (1) (Raguda).md",
-    "Main Files/Model Lists/OCs/Raguda - Snek (2)/Raguda - Snek (2) (Raguda).md",
     "Main Files/Model Lists/OCs/LeoDaModeler - Fem Shork (LeoDaModeler)/Images/LeoDaModeler Fem Shork (LeoDaModeler) Showcase NSFW.png",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/LeoDaModeler - Dallas (LeoDaModeler).md",
     "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/Images/LeoDaModeler Athena Lance (LeoDaModeler) Images.png",
     "Main Files/Model Lists/OCs/LeoDaModeler - Athena Lance (LeoDaModeler)/Images/LeoDaModeler Athena Lance (LeoDaModeler) Showcase.png",
     "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/Images/LeoDaModeler Dallas (LeoDaModeler) Images.png",
     "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/Images/LeoDaModeler Dallas (LeoDaModeler) Showcase.png",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/Images/LeoDaModeler Dallas (LeoDaModeler) Showcase NSFW.png",
-    "Megalist of Grok-Found Models.md",
-    "Main Files/Model Lists/Bases/Male/LeoDaModeler - Hunk/LeoDaModeler - Hunk (SCULPT).md",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Isabella (LeoDaModeler)/LeoDaModeler - Isabella (LeoDaModeler).md",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Islana (LeoDaModeler)/LeoDaModeler - Islana (LeoDaModeler).md",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Marcia (LeoDaModeler)/LeoDaModeler - Marcia (LeoDaModeler).md",
-    "Main Files/Model Lists/OCs/LeoDaModeler - Stella (LeoDaModeler)/LeoDaModeler - Stella (LeoDaModeler).md"
+    "Main Files/Model Lists/OCs/LeoDaModeler - Dallas (LeoDaModeler)/Images/LeoDaModeler Dallas (LeoDaModeler) Showcase NSFW.png"
   ]
 }
